@@ -213,6 +213,8 @@ Edit [`models.json`](models.json) to add, swap, or tune models:
 │   ├── requirements.txt       # Python dependencies for soldocr-app
 │   └── prompts/               # System and user OCR prompts for Gemma 4
 ├── frontend/                  # React 19 + Vite + Tailwind CSS v4 web interface
+├── .zenodo.json               # Zenodo archive metadata (author, supervisor, license)
+├── CITATION.cff               # Citation metadata for GitHub ("Cite this repository")
 ├── Caddyfile.example          # Example Caddy reverse-proxy configuration
 ├── Dockerfile.app             # Multi-stage Docker build (frontend + FastAPI backend)
 ├── LICENSE                    # CC BY-NC 4.0 license
@@ -225,6 +227,7 @@ Edit [`models.json`](models.json) to add, swap, or tune models:
 ## Credits & Acknowledgments
 
 - **Author:** Yanco Amor Torterolo Orta
+- **Supervisor:** Ana García Serrano
 - **Research Project:** [GRESEL-UNED](https://gresel-uned.hypotheses.org/gresel-uned)
 - **Host Institution:** [Laboratorio de Lingüística Informática (LLI-UAM)](http://www.lllf.uam.es/es/), Universidad Autónoma de Madrid
 

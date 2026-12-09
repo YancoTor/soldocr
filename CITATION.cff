@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+type: software
+message: "If you use SoldOCR in your research, please cite it using the metadata from this file."
+title: "SoldOCR"
+abstract: >-
+  Self-hostable multi-user web application for OCR of historical Spanish
+  documents using vision-language models on modest consumer GPUs (11 GB VRAM).
+  Developed within the GRESEL-UNED project and hosted at LLI-UAM.
+authors:
+  - family-names: "Torterolo Orta"
+    given-names: "Yanco Amor"
+    orcid: "https://orcid.org/0000-0002-3688-3293"
+    affiliation: "Laboratorio de Lingüística Informática (LLI-UAM), Universidad Autónoma de Madrid; Lenguajes y Sistemas Informáticos (LSI), UNED"
+repository-code: "https://github.com/YancoTor/soldocr"
+url: "https://leptis.lllf.uam.es/soldocr/"
+license: CC-BY-NC-4.0
+keywords:
+  - OCR
+  - historical Spanish
+  - digital humanities
+  - vision-language models
+  - Gemma 4
+  - Ollama

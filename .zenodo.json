@@ -1,0 +1,30 @@
+{
+  "title": "SoldOCR: Self-hostable web application for OCR of historical Spanish documents",
+  "description": "Self-hostable multi-user web application for OCR of historical Spanish documents using vision-language models on modest consumer GPUs (11 GB VRAM). Developed within the GRESEL-UNED project and hosted at Laboratorio de Lingüística Informática (LLI-UAM).",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "cc-by-nc-4.0",
+  "creators": [
+    {
+      "name": "Torterolo Orta, Yanco Amor",
+      "affiliation": "Laboratorio de Lingüística Informática (LLI-UAM), Universidad Autónoma de Madrid; Lenguajes y Sistemas Informáticos (LSI), UNED",
+      "orcid": "0000-0002-3688-3293"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "García Serrano, Ana",
+      "affiliation": "Lenguajes y Sistemas Informáticos (LSI), UNED",
+      "orcid": "0000-0003-0975-7205",
+      "type": "Supervisor"
+    }
+  ],
+  "keywords": [
+    "OCR",
+    "historical Spanish",
+    "digital humanities",
+    "vision-language models",
+    "Gemma 4",
+    "Ollama"
+  ]
+}

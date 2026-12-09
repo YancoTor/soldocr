@@ -1,0 +1,44 @@
+[
+  {
+    "id": "gemma3-4b",
+    "name": "Gemma 3 (4B) - Default",
+    "enabled": false,
+    "path": "/workspace/work/gemma3-4b",
+    "default": false
+  },
+  {
+    "id": "101_sin_eval",
+    "name": "Model 101 (Sin Eval)",
+    "enabled": false,
+    "path": "/workspace/work/101_sin_eval",
+    "default": false
+  },
+  {
+    "id": "femina",
+    "name": "Femina",
+    "enabled": false,
+    "path": "/workspace/work/femina",
+    "default": false
+  },
+  {
+    "id": "gemma4-4b",
+    "name": "Gemma 4 (E4B)",
+    "enabled": true,
+    "backend": "ollama",
+    "ollama_model": "gemma4:e4b-it-q4_K_M",
+    "image_mode": "raw_hq",
+    "image_dpi": 300,
+    "system_prompt_file": "backend/prompts/gemma4_ollama_system.txt",
+    "user_prompt_file": "backend/prompts/gemma4_ollama_user.txt",
+    "ollama_options": {
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 64,
+      "num_predict": 32768,
+      "num_ctx": 32768,
+      "repeat_penalty": 1.0
+    },
+    "default": true,
+    "unload_on_switch_away": true
+  }
+]

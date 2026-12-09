@@ -1,0 +1,12 @@
+# Ejemplo de configuración de Caddy para publicar SOLDOCR bajo /soldocr/
+# Copia este archivo a `Caddyfile` y sustituye `example.com` por tu dominio.
+
+example.com {
+    # Redirige /soldocr a /soldocr/ para que coincida con el base path de Vite (frontend/vite.config.js)
+    redir /soldocr /soldocr/
+
+    # Elimina el prefijo /soldocr y reenvía la petición al contenedor soldocr-app (puerto 8003)
+    handle_path /soldocr/* {
+        reverse_proxy localhost:8003
+    }
+}

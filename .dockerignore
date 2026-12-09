@@ -1,0 +1,15 @@
+# .dockerignore
+
+# Ignorar dependencias locales (CRUCIAL)
+**/node_modules
+**/dist
+**/build
+
+# Ignorar archivos de sistema y git
+**/.git
+**/.DS_Store
+.env
+
+# Ignorar caché de Python
+**/__pycache__
+**/*.pyc

@@ -13,6 +13,7 @@ authors:
     affiliation: "Laboratorio de Lingüística Informática (LLI-UAM), Universidad Autónoma de Madrid; Lenguajes y Sistemas Informáticos (LSI), UNED"
 repository-code: "https://github.com/YancoTor/soldocr"
 url: "https://leptis.lllf.uam.es/soldocr/"
+doi: "10.5281/zenodo.25013313"
 license: CC-BY-NC-4.0
 keywords:
   - OCR

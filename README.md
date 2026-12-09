@@ -14,6 +14,7 @@
   <img src="https://img.shields.io/badge/Inference-Ollama%20%2F%20Unsloth-111111" alt="Ollama / Unsloth" />
   <img src="https://img.shields.io/badge/GPU-11%20GB%20VRAM%20(RTX%202080%20Ti)-76B900?logo=nvidia&logoColor=white" alt="11GB VRAM GPU" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg" alt="License: CC BY-NC 4.0" /></a>
+  <a href="https://doi.org/10.5281/zenodo.25013313"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25013313.svg" alt="DOI" /></a>
 </p>
 
 ---

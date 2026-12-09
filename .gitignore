@@ -1,21 +1,7 @@
-# Carpetas excluidas del proyecto (modelos locales, notas y material auxiliar)
-101_sin_eval/
-claude/
-femina/
-gemma3-4b/
-md_old/
-otros/
-referencia_gemma4/
-
-# Configuración específica del servidor y copias antiguas
+# Local server configuration (see Caddyfile.example)
 /Caddyfile
-/Caddyfile_bk
-/Caddyfile.snippet
-/Dockerfile
-/Makefile_old
-backend/verify_imports.py
 
-# Datos de ejecución, cachés y bases de datos
+# Runtime data, caches, and databases
 backend/data/
 backend/processed/
 backend/uploads/
@@ -48,11 +34,11 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# Variables de entorno y secretos
+# Environment files and secrets
 .env
 .env.*
 
-# Sistema operativo y editores
+# OS and editors
 .DS_Store
 Thumbs.db
 .vscode/
